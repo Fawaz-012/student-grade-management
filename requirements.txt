@@ -1,0 +1,8 @@
+# Student Grade Management System - Requirements
+# Python 3.8 or higher required
+# No external dependencies - uses built-in libraries only
+
+# Built-in libraries used:
+# - sqlite3 (database)
+# - datetime (timestamps)
+# - typing (type hints)
